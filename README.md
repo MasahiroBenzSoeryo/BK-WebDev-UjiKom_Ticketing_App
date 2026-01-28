@@ -44,7 +44,7 @@ php artisan key:generate
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=ticketing_app
+DB_DATABASE=db_ticketing_app
 DB_USERNAME=root
 DB_PASSWORD=
 ```
